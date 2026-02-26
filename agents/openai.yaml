@@ -1,0 +1,4 @@
+interface:
+  display_name: "即梦 Seedance 导演"
+  short_description: "一句话生成电影级分镜与完整提示词"
+  default_prompt: "我给你一句话创意，你先问时长和视觉风格，再输出整体说明、分段提示词、设定与风格细化、完整可复制提示词。"
